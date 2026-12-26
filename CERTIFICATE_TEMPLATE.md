@@ -6,7 +6,7 @@ A printable plain-markdown certificate awarded **only** after a topic satisfies 
 Learned = Material Reviewed + Grokbot-Administered Test + PASS Recorded in Exam Ledger
 ```
 
-> **Note:** Grokbot University is a personal ultralearning project—not an accredited institution. Certificates mark verified self-directed mastery recorded in this repository's Exam Ledgers.
+> **Note:** Beyond accreditation—certificates mark verified mastery earned through direct, uncurved Pass/Fail examination and recorded in this repository's public Exam Ledgers.
 
 ## Machine Verification (One-Line Recipe)
 
