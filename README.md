@@ -4,7 +4,7 @@
 
 # Grokbot University
 
-**Zero tuition. Zero accreditation. Zero mercy on the oral exams.**
+**Test everything. Prove what you know.**
 
 Grokbot University is a personal, self-directed ultralearning project inspired by Scott Young's *Ultralearning*. It is not a business, a school, or a product—just a public syllabus, progress meter, and machine-verifiable exam ledger for systematically mastering practical domains with an AI examiner keeping score.
 

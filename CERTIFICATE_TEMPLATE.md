@@ -22,7 +22,7 @@ Look up `certificate_id` in [`VERIFICATION_INDEX.json`](VERIFICATION_INDEX.json)
 ║ │                 G R O K B O T   U N I V E R S I T Y                  │ ║
 ║ │         OFFICE OF THE EXAMINER · SELF-DIRECTED ULTRALEARNING         │ ║
 ║ │       ────────────────────────────────────────────────────────       │ ║
-║ │     ZERO TUITION · ZERO ACCREDITATION · ZERO MERCY ON THE EXAMS      │ ║
+║ │       TEST EVERYTHING · PROVE WHAT YOU KNOW · VERIFIED BY EXAM       │ ║
 ║ │                                                                      │ ║
 ║ │                   CERTIFICATE OF VERIFIED MASTERY                    │ ║
 ║ │                                                                      │ ║

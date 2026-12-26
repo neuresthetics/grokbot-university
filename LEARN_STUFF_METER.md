@@ -1,6 +1,6 @@
 # Learn Stuff Meter
 
-**Zero tuition. Zero accreditation. Zero mercy on the exams.**
+**Test everything. Prove what you know.**
 
 A plain-markdown progress tracker for Grokbot University. It measures cumulative certified learning hours across all four primary subjects against an informal, brand-agnostic education ladder, tracks points and cosmetic rewards, maps generic credential equivalents, and runs a Meta-Learning Maximizer to prioritize the highest-yield topics next.
 
