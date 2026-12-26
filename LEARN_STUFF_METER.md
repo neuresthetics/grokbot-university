@@ -174,6 +174,12 @@ Track *how* learning happens across exams—recall patterns, calculation speed, 
 | ---- | ------- | ------------ | ------------------: | --------------------: | ------------------------------------------- | ------------------------- | ----------------------- | --------------------------- |
 | 2026-12-26 | `01-project-management/` | PMBOK Five Process Groups (`v1 → v2`, voice) | Unlogged | Unlogged | Cold-recall failed on abstract middle phases (2–4), recovered fast once anchored to restoration/field operations language; learns cleanly by repetition after first success | Stuck: Initiating, Closing, operational spine (`Authorize/Plan/Build/Check/Hand Off`). Slipped on `v1`: Planning (Estimate+Budget+Timeline), Executing, Monitoring & Controlling (Actuals vs. Plan + Change Control) | `Fast → Moderate` · First refresh probe in 2–3 days | Anchor new terminology to field-operations language up front, then drill cold-recall repetitions after first clean pass |
 
+### Meta-Learning Notes & Open Design Questions
+
+- **2026-12-26 · Raw Transcript Value Thesis (Evidence Weight):** A raw, two-sided timestamped conversational feed carries the highest evidentiary weight—much like timestamped field documentation—because it is hard to fake and preserves the full teach-then-test loop in one unbroken stream.
+  - **Open Design Question:** Whether and how to store raw voice transcripts **privately** (outside this public repo) as the canonical primary record—potentially anchored here via a SHA-256 hash or Merkle leaf—while the public repo continues to hold clean structured extracts, Exam Ledger rows, and selective-disclosure proofs.
+- **2026-12-26 · Speech-Pattern Metacognition (Voice Exams):** Observed increasing awareness of `"um"` frequency and stuttering during live voice exams, along with an important delivery confound: pauses are sometimes filled deliberately to keep the voice examiner from jumping in mid-thought. Worth tracking over future sessions whether awareness reduces filler frequency, and separating genuine recall hesitation from turn-taking floor-holding when judging fluency.
+
 ## Update Protocol
 
 After every `PASS` recorded in a subject's Exam Ledger:
