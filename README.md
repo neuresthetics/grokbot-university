@@ -19,6 +19,10 @@ Grokbot University is a personal, self-directed ultralearning project inspired b
 3. **Strict scoring:** Every exam is **Pass / Fail**. No partial credit, no curving, and no self-graded vibes.
 4. **Retakes:** Unlimited. Failed topics get targeted review and a fresh exam until they pass cleanly.
 
+## Meta-Learning Principle
+
+Over time, the learner will extract meta-level insights about their own recall, calculation speed, and study patterns. These insights should be recorded as they emerge and used to accelerate future learning. The test logs themselves become training data on how the learner learns.
+
 ## Curriculum (In Priority Order)
 
 | # | Subject | Priority | Folder | Status |
