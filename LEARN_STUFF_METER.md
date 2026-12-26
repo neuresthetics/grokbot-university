@@ -172,7 +172,7 @@ Track *how* learning happens across exams—recall patterns, calculation speed, 
 
 | Date | Subject | Exam / Drill | Study Time (Review) | Exam Time (Cold Test) | Pattern Observed (Recall · Speed · Framing) | What Stuck / What Slipped | Decay Rate & Next Probe | Adjustment for Next Session |
 | ---- | ------- | ------------ | ------------------: | --------------------: | ------------------------------------------- | ------------------------- | ----------------------- | --------------------------- |
-| — | — | — | — | — | No exam data recorded yet | — | — | — |
+| 2026-12-26 | `01-project-management/` | PMBOK Five Process Groups (`v1 → v2`, voice) | Unlogged | Unlogged | Cold-recall failed on abstract middle phases (2–4), recovered fast once anchored to restoration/field operations language; learns cleanly by repetition after first success | Stuck: Initiating, Closing, operational spine (`Authorize/Plan/Build/Check/Hand Off`). Slipped on `v1`: Planning (Estimate+Budget+Timeline), Executing, Monitoring & Controlling (Actuals vs. Plan + Change Control) | `Fast → Moderate` · First refresh probe in 2–3 days | Anchor new terminology to field-operations language up front, then drill cold-recall repetitions after first clean pass |
 
 ## Update Protocol
 

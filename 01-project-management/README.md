@@ -318,4 +318,5 @@ This track takes a contractor from running work in the field to running the job:
 
 | Date | Topic | Mode (`voice` / `text`) | Result (`PASS` / `FAIL`) | Notes |
 | ---- | ----- | ----------------------- | ------------------------ | ----- |
-| — | — | — | — | No exams recorded yet |
+| 2026-12-26 | PMBOK Five Process Groups (`v1` cold-recall, phases 2–4) | `voice` | `FAIL` | Passed Initiating & Closing cold; missed Planning, Executing, Monitoring & Controlling on abstract recall. Anchored to operational spine (`Authorize / Plan / Build / Check / Hand Off`). |
+| 2026-12-26 | PMBOK Five Process Groups (`v2` retake, all 5 phases) | `voice` | `PASS` | Clean 5/5 pass: Initiating (Authorize), Planning (Estimate + Budget + Timeline), Executing (Build), Monitoring & Controlling (Actuals vs. Plan + Change Control), Closing (Hand Off). Ref: [`01-PM-2026-12-26-01`](exam-bank/2026-12-26-pmbok-five-process-groups.md). |
