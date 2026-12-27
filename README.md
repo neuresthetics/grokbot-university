@@ -40,6 +40,7 @@ Grokbot University is a personal, self-directed ultralearning project inspired b
 | [`LEARN_STUFF_METER.md`](LEARN_STUFF_METER.md) | Cumulative certified hours, brand-agnostic education ladder, points/rewards, Meta-Learning Log, and Maximizer |
 | [`CERTIFICATE_TEMPLATE.md`](CERTIFICATE_TEMPLATE.md) | Printable certificate template with cryptographic Registry ID (`GU-YYYY-UUID4_4-SHA256_12`) |
 | [`VERIFICATION_INDEX.json`](VERIFICATION_INDEX.json) & [`verify.py`](verify.py) | Machine-readable certificate index and zero-dependency SHA-256 + Exam Ledger verifier |
+| `neuresthetics/grokbot-university-private` *(private)* | Companion private repo holding unedited raw transcripts, voice artifacts, third-party GitHub commit timestamps, and `HASH_ANCHORS.json` SHA-256 anchors paired with public Cleaned-Raw Feeds |
 
 ## Meta-Learning Principle
 
@@ -59,6 +60,7 @@ Test logs are training data on *how* learning happens. By separating review time
 10. **Separate Study Time vs. Exam Time.** Logging review sessions separately from cold tests exposes the review-to-pass ratio so weak retention triggers a lever change rather than blindly adding hours.
 11. **Module Versioning & Non-Destructive History.** Every subject module carries a version tag tied to its underlying source material. When standards, codes, or field practices update, the module bumps to a new version and prior `PASS` records are marked **Superseded** rather than deleted—preserving the complete Exam Ledger as an auditable long-term growth curve.
 12. **Decay-Tuned Spaced-Repetition Refreshes.** After passing a topic, short cold-recall refresh probes are scheduled at expanding intervals calibrated to that topic's observed decay rate in the Meta-Learning Log (fast-fading topics are probed sooner; durable ones stretch further out). Refresh probes are lighter than the initial exam but remain strictly **Pass / Fail**.
+13. **Private Raw Archive + Public Cleaned-Raw Feeds.** Unedited two-sided voice/exam transcripts and voice artifacts live in the private companion repository `neuresthetics/grokbot-university-private` for third-party GitHub commit timestamps and privacy, while public Cleaned-Raw Feeds (stutters/fillers lightly trimmed, all wrong and right answers and attempt counts preserved) live in `<subject>/exam-bank/` anchored to the private raw stream by SHA-256 digest.
 
 ## MINDSPACE Attribution & Use
 

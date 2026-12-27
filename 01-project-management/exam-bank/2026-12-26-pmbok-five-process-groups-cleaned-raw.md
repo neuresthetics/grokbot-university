@@ -5,7 +5,7 @@
 - **Mode:** `voice` (teach-then-test)
 - **Ledger Ref:** `01-PM-2026-12-26-01`
 - **Primary Structured Record:** [`2026-12-26-pmbok-five-process-groups.md`](2026-12-26-pmbok-five-process-groups.md)
-- **Private Unedited Raw Transcript:** Stored privately off-repo *(pending raw audio/transcript export)*
+- **Private Unedited Raw Transcript:** `neuresthetics/grokbot-university-private` → `raw-transcripts/01-project-management/` *(pending raw audio/transcript export)*
 - **Raw Transcript SHA-256 Anchor:** `PENDING_PRIVATE_ARCHIVE`
 
 > **Provenance & Honesty Notice:** This first Cleaned-Raw Feed instance is reconstructed from the structured real-time call summaries captured during the `2026-12-26` voice session (`3:40–3:47 PM PT`). Because the live word-for-word audio transcript is not available inline to this logger, **no verbatim spoken dialogue or per-utterance timestamps have been fabricated**. Once an unedited raw transcript is exported to private storage, its SHA-256 hash should be anchored in `Raw Transcript SHA-256 Anchor` above and the cleaned verbatim turns can populate the feed section below.
